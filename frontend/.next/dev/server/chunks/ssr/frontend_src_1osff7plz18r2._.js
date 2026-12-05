@@ -8598,9 +8598,9 @@ __turbopack_context__.s([
     "apiUrl",
     ()=>apiUrl
 ]);
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:4000";
+const API_BASE_URL = "";
 function apiUrl(path) {
-    return `${API_BASE_URL}${path.startsWith("/") ? path : `/${path}`}`;
+    return path.startsWith("/") ? path : `/${path}`;
 }
 }),"[project]/frontend/src/lib/hapticEngine.ts [app-ssr] (ecmascript)",((__turbopack_context__) => {
 
