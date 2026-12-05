@@ -1,0 +1,12 @@
+{
+  "name": "sensecanvas-x-monorepo",
+  "version": "1.0.0",
+  "description": "SenseCanvas X: Education Without Barriers (Separate backend/ and frontend/)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix frontend run typecheck"
+  }
+}
